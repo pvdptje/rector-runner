@@ -1,0 +1,69 @@
+{
+  "name": "go-rector",
+  "displayName": "Go-Rector",
+  "description": "Runs rector commands via VS code command pallette",
+  "version": "1.0.0",
+  "publisher": "Gomotion",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pvdptje/go-rector"
+  },
+  "engines": {
+    "vscode": "^1.106.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "GoRector.processFile",
+        "title": "Rector: Process current file"
+      },
+      {
+        "command": "GoRector.dryRunFile",
+        "title": "Rector: Dry run current File"
+      },
+      {
+        "command": "GoRector.processFolder",
+        "title": "Rector: Process folder of current file"
+      },
+      {
+        "command": "GoRector.dryRunFolder",
+        "title": "Rector: Dry run folder of current file"
+      },
+      {
+        "command": "GoRector.dryRun",
+        "title": "Rector: Dry run your rector config"
+      },
+      {
+        "command": "GoRector.process",
+        "title": "Rector: Process your rector config"
+      },
+      {
+        "command": "GoRector.listRules",
+        "title": "Rector: List Rules"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.106.1",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.46.3",
+    "eslint": "^9.39.1",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}

@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build Output (The compiled JS files)
+out/
+
+# Testing artifacts (Where VS Code Test runner downloads VS Code)
+.vscode-test/
+
+# The packaged extension file (You have one in your screenshot)
+*.vsix
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment/Local Settings
+# (Optional: keep this if you want to share launch configs, 
+# usually safest to ignore the whole folder if you have personal settings)
+.vscode/
+!/.vscode/launch.json
+!/.vscode/tasks.json
+
+# Logs
+npm-debug.log
+yarn-error.log

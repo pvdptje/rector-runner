@@ -1,0 +1,25 @@
+.vscode/**
+.vscode-test/**
+src/**
+test/**
+
+# Exclude build config files
+tsconfig.json
+.eslintrc.json
+eslint.config.mjs
+.vscode-test.mjs
+vsc-extension-quickstart.md
+
+# Exclude Git files
+.gitignore
+.git/**
+
+# Exclude the output map files (optional, makes extension smaller)
+out/**/*.map
+out/test/**
+
+# Exclude any packaged versions inside the folder
+*.vsix
+
+# Exclude CI/CD files (if you add them later)
+.github/**
